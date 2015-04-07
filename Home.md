@@ -21,10 +21,7 @@ Tentative Dates
 - January: Splash page
 - January 26th: Site launch / Call for proposals (talks and tutorials)
 - April: Full website
-- May 4th: Talk and tutorial proposals due
+- May 15th: Talk and tutorial proposals due
 - June 1st: Announce selected talks and tutorials
-- June 8th: Announce conference schedule
-
-Private Links
-=============
+- June 10th: Announce conference schedule
 
