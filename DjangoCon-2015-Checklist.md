@@ -1,6 +1,6 @@
 ### DjangoCon Reset
 
-- [ ] Create a new DjangoCon repo (wiki, etc)
+- [x] Create a new DjangoCon repo (wiki, etc)
 - [ ] Thank you blog post
 - [ ] Solicit post-mortem feedback from staff
 - [ ] Enter DjangoCon 2014 expenses
