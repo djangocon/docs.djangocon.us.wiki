@@ -25,28 +25,26 @@
 - [ ] Brainstorm fun ideas
 - [ ] Determine budget for design
 - [ ] Determine budget for website
-- [ ] Determine budget for childcare
 - [ ] Determine budget for financial aid
 - [ ] Determine budget for swag
 - [ ] Determine budget for t-shirts
 - [ ] Determine budget for the opening reception
-- [ ] Review budget with the DEFNA board
+- [x] Review budget with the DEFNA board
 - [ ] Enter all DjangoCon expenses
 
 ### Communications
 
 - [ ] Email all attendees 1 month before DjangoCon
 - [ ] Do two email blasts to user groups (call for proposals, registration)
-- [ ] Update the @DjangoCon twitter account bio with the new DjangoCon dates 
+- [x] Update the @DjangoCon twitter account bio with the new DjangoCon dates 
 - [ ] Blog call for launch day sponsors [PyCon example](http://pycon.blogspot.ca/2014/06/call-for-pycon-2015-launch-day-sponsors.html)
-- [ ] Blog site launch [PyCon example](http://pycon.blogspot.ca/2014/07/pycon-2015-has-launched.html)
-- [ ] Blog call for proposals - talks [PyCon example](http://pycon.blogspot.ca/2014/08/pycon-2015-call-for-proposals-is-open.html)
-- [ ] Blog call for proposals - tutorials [PyCon example](http://pycon.blogspot.ca/2014/08/pycon-2015-call-for-proposals-is-open.html)
+- [x] Blog site launch [PyCon example](http://pycon.blogspot.ca/2014/07/pycon-2015-has-launched.html)
+- [x] Blog call for proposals - talks [PyCon example](http://pycon.blogspot.ca/2014/08/pycon-2015-call-for-proposals-is-open.html)
+- [x] Blog call for proposals - tutorials [PyCon example](http://pycon.blogspot.ca/2014/08/pycon-2015-call-for-proposals-is-open.html)
 - [ ] Blog call for proposal reviewers [PyCon example](http://pycon.blogspot.ca/2014/09/update-on-talks-tutorials-program.html)
 - [ ] Blog financial aid [PyCon example](http://pycon.blogspot.ca/2014/09/last-chance-to-submit-talk-or-tutorial.html)
 - [ ] Blog call for proposals reminders [PyCon example](http://pycon.blogspot.ca/2014/09/last-chance-to-submit-talk-or-tutorial.html)
 - [ ] Blog registration opens [PyCon example](http://pycon.blogspot.ca/2014/09/pycon-2015-registration-is-open.html)
-- [ ] Blog childcare [PyCon example](http://pycon.blogspot.ca/2014/09/last-chance-to-submit-talk-or-tutorial.html)
 - [ ] Blog early bird ticket warning [PyCon example](http://pycon.blogspot.ca/2014/10/posters-due-november-1-early-bird.html)
 - [ ] Blog keynote selection
 - [ ] Blog accepted talks, tutorials [PyCon example](http://pycon.blogspot.ca/2014/12/pycon-2015-tutorial-schedule-announced.html), and posters
@@ -73,13 +71,12 @@
 ### Sponsors
 
 - [ ] Call for launch day sponsors
-- [ ] Review & update sponsorship prospectus
+- [x] Review & update sponsorship prospectus
 - [ ] Email past sponsors about being launch day sponsors
 - [ ] Create guidelines for sponsor swag
 - [ ] Create ad guide for sponsors (sizes, formats, etc)
 - [ ] Create sponsors manual
 - [ ] Update sponsor information on the site
-- [ ] Email sponsors - encourage them to add their job postings to the site
 - [ ] Email sponsors - reminders about print program assets
 - [ ] Tweet each sponsor as they sign-up
 - [ ] Collect the sponsor assets for the print program
@@ -101,7 +98,7 @@
 ### Misc Tech
 
 - [ ] Solve the mass email problem (mailgun?)
-- [ ] Update DjangoCon.us site to be more current
+- [x] Update DjangoCon.us site to be more current
 - [ ] Password manager
 - [ ] Notify Freenode as soon as we know our IP for the conference
 
@@ -218,21 +215,6 @@
 - [ ] Make sure sprinters know when & where lunch is so food isn't wasted
 - [ ] Check the temperature of the sprints rooms
 
-### DjangoCon Dinners
-
-- [ ] Determine how many DjangoCon Dinners we'll have
-- [ ] Determine the cost of each dinner
-- [ ] Determine where those dinners will be held
-- [ ] Determine the dinner themes
-- [ ] Determine who will host those dinners
-- [ ] Create registration for the dinners
-- [ ] Update the DjangoCon Dinners page on the site
-- [ ] Arrange and communicate the A/V requirements, layout, etc
-- [ ] Check-in with the dinners hosts in the weeks prior to the conference
-- [ ] Have the registration desk print off the dinner attendee lists at 5pm before the dinner
-- [ ] On-site dinner ticket collection (two DjangoCon volunteers per dinner)
-- [ ] Thank the dinner hosts
-
 ### Swag
 
 - [ ] Design DjangoCon stickers
@@ -248,15 +230,6 @@
 ### Opening Reception
 
 - [ ] TODO
-
-### Childcare
-
-- [ ] Determine who will be providing childcare
-- [ ] Determine the cost per child per day
-- [ ] Update the childcare page on the site
-- [ ] Create registration for childcare 
-- [ ] Email people registered for childcare just before DjangoCon
-- [ ] Save that email in this repo for future reference
 
 ### Outreach
 
@@ -303,7 +276,7 @@
 
 ### A/V
 
-- [ ] Determine which company will be doing the A/V
+- [x] Determine which company will be doing the A/V
 - [ ] Who's creating video splash screen?
 - [ ] Video Editing?
 - [ ] Create new YouTube channel for the current year under the DjangoCon account (David Wolever has login info)
@@ -359,7 +332,6 @@
 - [ ] Talks
 - [ ] Tutorials
 - [ ] Sponsor Workshops
-- [ ] Childcare
 - [ ] Sprints
 - [ ] Misc Lunches
 - [ ] Lunches
