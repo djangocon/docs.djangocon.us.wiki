@@ -35,10 +35,9 @@
 
 ### Communications
 
-- [ ] Ditch the press releases entirely?
 - [ ] Email all attendees 1 month before DjangoCon
 - [ ] Do two email blasts to user groups (call for proposals, registration)
-- [ ] [June 16, 2014] Update the @DjangoCon twitter account bio with the new DjangoCon dates 
+- [ ] Update the @DjangoCon twitter account bio with the new DjangoCon dates 
 - [ ] Blog call for launch day sponsors [PyCon example](http://pycon.blogspot.ca/2014/06/call-for-pycon-2015-launch-day-sponsors.html)
 - [ ] Blog site launch [PyCon example](http://pycon.blogspot.ca/2014/07/pycon-2015-has-launched.html)
 - [ ] Blog call for proposals - talks [PyCon example](http://pycon.blogspot.ca/2014/08/pycon-2015-call-for-proposals-is-open.html)
